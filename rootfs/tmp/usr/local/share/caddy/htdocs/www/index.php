@@ -43,6 +43,33 @@
   <link rel="apple-touch-icon" href="./images/icon.png" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
   <link rel="stylesheet" type="text/css" href="./css/cookieconsent.css" />
+  <style>
+    .cc-window.cc-banner,
+    .cc-window.cc-floating {
+      width: 100%;
+      max-width: 100%;
+      left: 0;
+      right: 0;
+      box-sizing: border-box;
+    }
+    @media screen and (min-width: 415px) {
+      .cc-window.cc-floating {
+        bottom: 0;
+        flex-direction: row;
+        align-items: center;
+      }
+      .cc-window.cc-floating:not(.cc-theme-edgeless) {
+        padding: 1em 1.8em;
+      }
+      .cc-window.cc-floating .cc-message {
+        flex: 1;
+        margin-bottom: 0;
+      }
+      .cc-window.cc-floating .cc-compliance {
+        flex: 0 0 auto;
+      }
+    }
+  </style>
   <link rel="stylesheet" href="./css/bootstrap.css" />
   <link rel="stylesheet" href="./css/index.css" />
   <script src="./js/errorpages/isup.js"></script>
