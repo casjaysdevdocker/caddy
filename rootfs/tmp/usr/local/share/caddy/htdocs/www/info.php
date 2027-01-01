@@ -13,7 +13,6 @@
 # @@File             :  info.php
 # @@Description      :  html document
 # @@Changelog        :  Updated header
-# @@TODO             :  
 # @@Other            :  
 # @@Resource         :  
 # @@Terminal App     :  no
@@ -55,7 +54,7 @@
     <br /><br />
     <h1 class="m-5">Congratulations PHP has been successfully configured</h1>
     <br /><br />
-    <?php phpinfo(); ?>
+    <?php echo "PHP-FPM is available."; ?>
     <br /><br />
   </div>
 </body>

@@ -13,7 +13,6 @@
 # @@File             :  index.php
 # @@Description      :  php document
 # @@Changelog        :  Updated header
-# @@TODO             :  
 # @@Other            :  
 # @@Resource         :  
 # @@Terminal App     :  no

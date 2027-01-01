@@ -11,7 +11,6 @@
 # @@File             :  healthcheck
 # @@Description      :  Docker container healthcheck — HTTP/TCP/process/file checks
 # @@Changelog        :  Rewrote as a real Docker HEALTHCHECK probe
-# @@TODO             :  Better documentation
 # @@Other            :
 # @@Resource         :
 # @@Terminal App     :  no
